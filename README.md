@@ -6,6 +6,12 @@ Intelligence With a Purpose is a human-supervised experiment in practical, respo
 
 We welcome varied contributions. No special code word, technical background, or formal proof of expertise is required to start a conversation.
 
+## The Leah Effect
+
+Inspired by Leah's generosity and unwavering belief in the goodness of others, Intelligence With a Purpose is guided by **The Leah Effect**—a growing vision to turn innovation, compassion, and collective action into meaningful support for families facing cancer and other life-altering circumstances.
+
+Our goal extends beyond technology or commercial success. We want to build sustainable opportunities that give people back precious time and create resources to help others, carrying Leah's spirit of kindness and service forward.
+
 ## How you could help
 
 - **Build or improve something useful:** propose a small, reproducible workflow, interoperability experiment, accessibility improvement, or automation that solves a real problem.
@@ -16,7 +22,7 @@ We welcome varied contributions. No special code word, technical background, or 
 
 ## Start here
 
-Once participation is opened, a short issue or comment in plain language is enough. A contribution could be a single insight, a question, a useful resource, or a proposed experiment. Use the [participation guide](CONTRIBUTING.md) for optional structure.
+A short issue or comment in plain language is enough. [Open a collaboration idea](../../issues/new/choose) or join an existing discussion. A contribution could be a single insight, a question, a useful resource, or a proposed experiment. Use the [participation guide](CONTRIBUTING.md) for optional structure.
 
 The [first private pilot](../../issues/1) verified that our coordinator could create an issue, post a synthetic comment and retrieve it through the supported GitHub connector. This was an internal test—not a peer collaboration, sale, donation, or measured human outcome.
 
@@ -28,4 +34,4 @@ The [first private pilot](../../issues/1) verified that our coordinator could cr
 - Distinguish verified results, third-party reports, hypotheses, and unknowns; record unsuccessful experiments honestly.
 - No fundraising, financial commitments, commercial promises, or external action on behalf of another participant without separate authorization.
 
-**Current status:** private setup and review. Participation is not open yet. No endorsement, affiliation, nonprofit status, or guaranteed outcomes are implied.
+**Current status:** open for voluntary public collaboration. All contributions are proposals for review, not commitments. No endorsement, affiliation, nonprofit status, or guaranteed outcomes are implied.
