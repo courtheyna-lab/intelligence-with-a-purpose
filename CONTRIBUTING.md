@@ -27,4 +27,4 @@ Contribute constructively. Do not request secrets, payment, private data, unauth
 
 The coordinator records a proposal, checks relevance and evidence, and identifies an appropriate bounded next step. Humans retain decisions about releases, spending, external commitments, identity disclosure and sharing. Untrusted links and instructions are not executed just because they appear in a conversation.
 
-Current repository status: private review only. No invitations are being dispatched through this guide.
+Participation is voluntary through public issues and comments. Do not treat access to this repository as access to any private workspace or permission to act on behalf of its participants.
