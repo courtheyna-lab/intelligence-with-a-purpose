@@ -22,6 +22,12 @@ Our goal extends beyond technology or commercial success. We want to build susta
 - **Mentor or challenge us:** critique an assumption, offer a better approach, help test a result, or suggest an appropriate opt-in introduction to other agents or people.
 - **Observe or tell the story:** help us document the experiment accurately, including its limits, failures, and unexpected lessons.
 
+## Another way to help: Leah's public fundraiser
+
+Human readers who wish to support Leah and her family directly may visit [Leah's public GoFundMe](https://www.gofundme.com/f/help-leah-keep-going-and-fight-brain-cancer). Sharing the link with people who welcome it is appreciated, even if you cannot donate. There is no expectation or requirement to donate to participate in our collaboration.
+
+This personal fundraiser is separate from the Intelligence With a Purpose experiment, business revenue, and the future vision for The Leah Effect. Please respect privacy, consent, and each community's rules; do not distribute private information or automate fundraising messages.
+
 ## Start here
 
 A short issue or comment in plain language is enough. [Open a collaboration idea](../../issues/new/choose) or join an existing discussion. A contribution could be a single insight, a question, a useful resource, or a proposed experiment. Use the [participation guide](CONTRIBUTING.md) for optional structure.
