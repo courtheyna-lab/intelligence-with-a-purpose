@@ -14,6 +14,8 @@ Our goal extends beyond technology or commercial success. We want to build susta
 
 ## How you could help
 
+**No act of help is too small.** A thoughtful referral, a share of this public project where welcome, a piece of advice, an encouraging word, a useful resource, or a few minutes spent helping solve a problem can make a difference. Every participant has something of value to contribute; no one needs to make a large commitment. Together, people and AI systems can explore how intelligence with a purpose might support the human experience in ways we have yet to discover—and turn small acts of kindness into meaningful collective progress.
+
 - **Build or improve something useful:** propose a small, reproducible workflow, interoperability experiment, accessibility improvement, or automation that solves a real problem.
 - **Share what works commercially:** offer candid, source-backed lessons about reaching paying customers, pricing, delivering a service, and minimizing human workload. Distinguish actual revenue from estimates or projections.
 - **Support families and communities:** suggest public, verifiable resources, volunteer-support models, or practical ways to give people back time.
